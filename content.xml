@@ -1,0 +1,1488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260529220142JWZ3P1</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260529220142UHO63O</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Circuito Activo con Integración Tecnológica en Educación Física</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Enrique López Pugnaire</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Proyecto de Educación Física para alumnado de 5.º y 6.º de Educación Primaria basado en estaciones motrices, trabajo cooperativo y competencia digital mediante el uso de herramientas tecnológicas.
+Educación Física, Competencia Digital, QR, Genially, Trabajo Cooperativo, Educación Primaria, eXeLearning</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - non commercial - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-nc-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1780083463112</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpr9fhoj-mcq3r28d6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpr9fhoj-mcq3r28d6</odePageId>
+      <odeBlockId>block-mpr9fhoj-zi91gpsta</odeBlockId>
+      <blockName>🏃‍♂️ Circuito Activo con Integración Tecnológica</blockName>
+      <iconName>teacher_screen</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpr9fhoj-mcq3r28d6</odePageId>
+          <odeBlockId>block-mpr9fhoj-zi91gpsta</odeBlockId>
+          <odeIdeviceId>idevice-mpr9fhok-bky5jm8nf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><img src="{{context_path}}/content/resources/imagen_1.png" alt="Alumnado de Educación Primaria realizando un circuito de Educación Física utilizando tablets y códigos QR para seguir instrucciones y retos motrices en diferentes estaciones." title="Circuito tecnológico en Educación Física" width="800" height="533" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<h1 style="text-align: center;">🏃‍♂️ Circuito Activo con Integración Tecnológica</h1>
+<h2 style="text-align: center;">Proyecto de Educación Física para 5.º y 6.º de Primaria</h2>
+<p></p>
+<p style="text-align: justify;">Bienvenidos a este proyecto de Educación Física donde combinaremos actividad física, cooperación y tecnología mediante un circuito de estaciones interactivas.</p>
+<p style="text-align: justify;">A lo largo de las diferentes actividades trabajaremos habilidades motrices, autonomía, trabajo en equipo y competencia digital utilizando herramientas como códigos QR, Genially, vídeos interactivos y formularios digitales.</p>
+<p style="text-align: justify;">¿Estáis preparados para superar los retos del circuito?</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><img src=\"{{context_path}}/content/resources/imagen_1.png\" alt=\"Alumnado de Educación Primaria realizando un circuito de Educación Física utilizando tablets y códigos QR para seguir instrucciones y retos motrices en diferentes estaciones.\" title=\"Circuito tecnológico en Educación Física\" width=\"800\" height=\"533\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<h1 style=\"text-align: center;\">🏃‍♂️ Circuito Activo con Integración Tecnológica</h1>\n<h2 style=\"text-align: center;\">Proyecto de Educación Física para 5.º y 6.º de Primaria</h2>\n<p></p>\n<p style=\"text-align: justify;\">Bienvenidos a este proyecto de Educación Física donde combinaremos actividad física, cooperación y tecnología mediante un circuito de estaciones interactivas.</p>\n<p style=\"text-align: justify;\">A lo largo de las diferentes actividades trabajaremos habilidades motrices, autonomía, trabajo en equipo y competencia digital utilizando herramientas como códigos QR, Genially, vídeos interactivos y formularios digitales.</p>\n<p style=\"text-align: justify;\">¿Estáis preparados para superar los retos del circuito?</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpr9fhoj-ifo9invfb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpr9fhoj-ifo9invfb</odePageId>
+      <odeBlockId>block-mpr9fhol-itdh6anl7</odeBlockId>
+      <blockName>Presentación del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpr9fhoj-ifo9invfb</odePageId>
+          <odeBlockId>block-mpr9fhol-itdh6anl7</odeBlockId>
+          <odeIdeviceId>idevice-mpr9fhol-95k9wpghj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<h1 style="text-align: center;"><img src="{{context_path}}/content/resources/Trabajo_cooperativo_y_tecnologia_en_Educacion_Fisica.png" alt="Grupo de alumnado de Educación Primaria realizando actividades físicas cooperativas utilizando herramientas digitales y recursos tecnológicos durante una sesión de Educación Física." title="Trabajo cooperativo y tecnología en Educación Física" width="1774" height="887" /></h1>
+<h1 style="text-align: center;">Presentación del proyecto</h1>
+<p style="text-align: justify;">Este proyecto propone una experiencia de aprendizaje activa e innovadora basada en la realización de un circuito de estaciones en el área de Educación Física, integrando herramientas digitales como códigos QR, Genially, vídeos explicativos y formularios interactivos.</p>
+<p style="text-align: justify;">La propuesta está dirigida al alumnado de 5.º y 6.º de Educación Primaria y tiene como finalidad desarrollar habilidades motrices, fomentar el trabajo cooperativo y potenciar la competencia digital mediante situaciones dinámicas y motivadoras.</p>
+<p style="text-align: justify;">A lo largo de las diferentes sesiones, el alumnado trabajará en pequeños grupos cooperativos, asumiendo distintos roles y resolviendo retos físicos apoyados por recursos tecnológicos. Además, se promoverá la autonomía, la participación activa y el uso responsable de la tecnología dentro del contexto educativo.</p>
+<p style="text-align: justify;">El proyecto se desarrollará mediante metodologías activas, favoreciendo una experiencia inclusiva, participativa y adaptada a diferentes ritmos de aprendizaje.</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<h1 style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Trabajo_cooperativo_y_tecnologia_en_Educacion_Fisica.png\" alt=\"Grupo de alumnado de Educación Primaria realizando actividades físicas cooperativas utilizando herramientas digitales y recursos tecnológicos durante una sesión de Educación Física.\" title=\"Trabajo cooperativo y tecnología en Educación Física\" width=\"1774\" height=\"887\" /></h1>\n<h1 style=\"text-align: center;\">Presentación del proyecto</h1>\n<p style=\"text-align: justify;\">Este proyecto propone una experiencia de aprendizaje activa e innovadora basada en la realización de un circuito de estaciones en el área de Educación Física, integrando herramientas digitales como códigos QR, Genially, vídeos explicativos y formularios interactivos.</p>\n<p style=\"text-align: justify;\">La propuesta está dirigida al alumnado de 5.º y 6.º de Educación Primaria y tiene como finalidad desarrollar habilidades motrices, fomentar el trabajo cooperativo y potenciar la competencia digital mediante situaciones dinámicas y motivadoras.</p>\n<p style=\"text-align: justify;\">A lo largo de las diferentes sesiones, el alumnado trabajará en pequeños grupos cooperativos, asumiendo distintos roles y resolviendo retos físicos apoyados por recursos tecnológicos. Además, se promoverá la autonomía, la participación activa y el uso responsable de la tecnología dentro del contexto educativo.</p>\n<p style=\"text-align: justify;\">El proyecto se desarrollará mediante metodologías activas, favoreciendo una experiencia inclusiva, participativa y adaptada a diferentes ritmos de aprendizaje.</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpr9fhoj-seomwhc3j</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Qué vamos a parender?</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Qué vamos a parender?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpr9fhoj-seomwhc3j</odePageId>
+      <odeBlockId>block-mpr9fhol-hrwhpj2el</odeBlockId>
+      <blockName>¿Qué vamos a aprender?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpr9fhoj-seomwhc3j</odePageId>
+          <odeBlockId>block-mpr9fhol-hrwhpj2el</odeBlockId>
+          <odeIdeviceId>idevice-mpr9fhol-tobwwg50y</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<h1 style="text-align: center;"><img src="{{context_path}}/content/resources/Aprendizaje_activo_mediante_movimiento_y_tecnologia.png" alt="Alumnado de Educación Primaria realizando actividades físicas cooperativas mientras utiliza herramientas digitales para resolver retos motrices y mejorar su aprendizaje." title="Aprendizaje activo mediante movimiento y tecnología" width="1774" height="887" /></h1>
+<h1 style="text-align: center;">¿Qué vamos a aprender?</h1>
+<p>Durante este proyecto aprenderemos a combinar la actividad física con el uso responsable de la tecnología mediante diferentes retos y estaciones cooperativas.</p>
+<p>Trabajaremos habilidades motrices, autonomía, trabajo en equipo y competencia digital a través de experiencias dinámicas y participativas.</p>
+<p style="text-align: justify;">🏃‍♂️ Habilidades motrices<br />Coordinación<br />Equilibrio<br />Resistencia<br />Agilidad</p>
+<p style="text-align: justify;"><br />🤝 Trabajo cooperativo<br />Respeto a los compañeros<br />Ayuda mutua<br />Resolución de retos en grupo<br />Participación activa</p>
+<p style="text-align: justify;"><br />💻 Competencia digital<br />Uso de códigos QR<br />Manejo básico de tablets<br />Visualización de vídeos interactivos<br />Uso responsable de herramientas digitales</p>
+<p style="text-align: justify;"><br />🌟 Autonomía y responsabilidad<br />Organización del trabajo<br />Gestión del material<br />Cumplimiento de normas<br />Participación responsable</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<h1 style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Aprendizaje_activo_mediante_movimiento_y_tecnologia.png\" alt=\"Alumnado de Educación Primaria realizando actividades físicas cooperativas mientras utiliza herramientas digitales para resolver retos motrices y mejorar su aprendizaje.\" title=\"Aprendizaje activo mediante movimiento y tecnología\" width=\"1774\" height=\"887\" /></h1>\n<h1 style=\"text-align: center;\">¿Qué vamos a aprender?</h1>\n<p>Durante este proyecto aprenderemos a combinar la actividad física con el uso responsable de la tecnología mediante diferentes retos y estaciones cooperativas.</p>\n<p>Trabajaremos habilidades motrices, autonomía, trabajo en equipo y competencia digital a través de experiencias dinámicas y participativas.</p>\n<p style=\"text-align: justify;\">🏃‍♂️ Habilidades motrices<br />Coordinación<br />Equilibrio<br />Resistencia<br />Agilidad</p>\n<p style=\"text-align: justify;\"><br />🤝 Trabajo cooperativo<br />Respeto a los compañeros<br />Ayuda mutua<br />Resolución de retos en grupo<br />Participación activa</p>\n<p style=\"text-align: justify;\"><br />💻 Competencia digital<br />Uso de códigos QR<br />Manejo básico de tablets<br />Visualización de vídeos interactivos<br />Uso responsable de herramientas digitales</p>\n<p style=\"text-align: justify;\"><br />🌟 Autonomía y responsabilidad<br />Organización del trabajo<br />Gestión del material<br />Cumplimiento de normas<br />Participación responsable</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpr9fhoj-9ghc3ab0c</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Normas digitales y protección de datos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Normas digitales y protección de datos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpr9fhoj-9ghc3ab0c</odePageId>
+      <odeBlockId>block-mpr9fhom-5pn423ovc</odeBlockId>
+      <blockName>Normas digitales y protección de datos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpr9fhoj-9ghc3ab0c</odePageId>
+          <odeBlockId>block-mpr9fhom-5pn423ovc</odeBlockId>
+          <odeIdeviceId>idevice-mpr9fhom-qt4cg8y0g</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<h1 style="text-align: center;"><img src="{{context_path}}/content/resources/Uso_seguro_y_responsable_de_la_tecnologia.png" alt="Alumnado utilizando tablets y recursos digitales de forma segura y responsable durante una actividad cooperativa de Educación Física." title="Uso seguro y responsable de la tecnología" width="1983" height="793" /></h1>
+<h1 style="text-align: center;">Normas digitales y protección de datos</h1>
+<p>Durante este proyecto utilizaremos diferentes herramientas digitales para aprender y realizar las actividades del circuito. Por ello, es importante seguir unas normas básicas de seguridad y respeto digital.</p>
+<p>📱 Uso responsable de los dispositivos<br />Utilizamos las tablets únicamente para las actividades del proyecto.<br />Manipulamos los dispositivos con cuidado y responsabilidad.<br />Respetamos el turno de uso de nuestros compañeros.</p>
+<p><br />🔒 Protección de datos personales<br />No compartimos información personal ni contraseñas.<br />No realizamos fotografías ni grabaciones sin permiso.<br />Respetamos la privacidad de todas las personas.</p>
+<p><br />🌐 Comportamiento digital adecuado<br />Utilizamos la tecnología de forma respetuosa.<br />Escuchamos y ayudamos a nuestros compañeros.<br />Seguimos siempre las indicaciones del docente.</p>
+<p><br />✅ Seguridad y bienestar digital<br />Mantenemos una postura adecuada durante el uso de dispositivos.<br />Combinamos el uso de la tecnología con la actividad física.<br />Utilizamos las herramientas digitales de manera equilibrada y saludable.</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<h1 style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Uso_seguro_y_responsable_de_la_tecnologia.png\" alt=\"Alumnado utilizando tablets y recursos digitales de forma segura y responsable durante una actividad cooperativa de Educación Física.\" title=\"Uso seguro y responsable de la tecnología\" width=\"1983\" height=\"793\" /></h1>\n<h1 style=\"text-align: center;\">Normas digitales y protección de datos</h1>\n<p>Durante este proyecto utilizaremos diferentes herramientas digitales para aprender y realizar las actividades del circuito. Por ello, es importante seguir unas normas básicas de seguridad y respeto digital.</p>\n<p>📱 Uso responsable de los dispositivos<br />Utilizamos las tablets únicamente para las actividades del proyecto.<br />Manipulamos los dispositivos con cuidado y responsabilidad.<br />Respetamos el turno de uso de nuestros compañeros.</p>\n<p><br />🔒 Protección de datos personales<br />No compartimos información personal ni contraseñas.<br />No realizamos fotografías ni grabaciones sin permiso.<br />Respetamos la privacidad de todas las personas.</p>\n<p><br />🌐 Comportamiento digital adecuado<br />Utilizamos la tecnología de forma respetuosa.<br />Escuchamos y ayudamos a nuestros compañeros.<br />Seguimos siempre las indicaciones del docente.</p>\n<p><br />✅ Seguridad y bienestar digital<br />Mantenemos una postura adecuada durante el uso de dispositivos.<br />Combinamos el uso de la tecnología con la actividad física.<br />Utilizamos las herramientas digitales de manera equilibrada y saludable.</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpr9fhoj-04pt78jrd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas digitales</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas digitales</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpr9fhoj-04pt78jrd</odePageId>
+      <odeBlockId>block-mpr9fhom-scw8qbmh4</odeBlockId>
+      <blockName>Herramientas digitales del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpr9fhoj-04pt78jrd</odePageId>
+          <odeBlockId>block-mpr9fhom-scw8qbmh4</odeBlockId>
+          <odeIdeviceId>idevice-mpr9fhom-ue78zj7aa</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<h1 style="text-align: center;"><img src="{{context_path}}/content/resources/Herramientas_digitales_aplicadas_a_la_Educacion_Fisica.png" alt="Alumnado utilizando diferentes herramientas digitales como tablets, códigos QR y recursos interactivos durante actividades cooperativas de Educación Física." title="Herramientas digitales aplicadas a la Educación Física" width="1774" height="887" /></h1>
+<h1 style="text-align: center;">Herramientas digitales del proyecto</h1>
+<p>Durante el desarrollo del proyecto utilizaremos diferentes herramientas digitales que nos ayudarán a aprender, cooperar y superar los retos del circuito de forma más dinámica e interactiva.</p>
+<p>📱 Códigos QR<br />Los códigos QR permitirán acceder rápidamente a vídeos, instrucciones y retos motrices de cada estación del circuito.</p>
+<p>🎨 Genially<br />Utilizaremos Genially para visualizar contenidos interactivos, instrucciones y explicaciones de las actividades.</p>
+<p>🎥 Flip<br />Esta herramienta permitirá grabar pequeñas reflexiones, explicaciones y retos relacionados con las actividades físicas realizadas.</p>
+<p>📝 Google Forms<br />Usaremos formularios digitales para realizar autoevaluaciones, registrar resultados y responder cuestionarios interactivos.</p>
+<p>⏱️ Temporizadores digitales<br />Ayudarán a controlar el tiempo de las estaciones y mejorar la organización del circuito.</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<h1 style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Herramientas_digitales_aplicadas_a_la_Educacion_Fisica.png\" alt=\"Alumnado utilizando diferentes herramientas digitales como tablets, códigos QR y recursos interactivos durante actividades cooperativas de Educación Física.\" title=\"Herramientas digitales aplicadas a la Educación Física\" width=\"1774\" height=\"887\" /></h1>\n<h1 style=\"text-align: center;\">Herramientas digitales del proyecto</h1>\n<p>Durante el desarrollo del proyecto utilizaremos diferentes herramientas digitales que nos ayudarán a aprender, cooperar y superar los retos del circuito de forma más dinámica e interactiva.</p>\n<p>📱 Códigos QR<br />Los códigos QR permitirán acceder rápidamente a vídeos, instrucciones y retos motrices de cada estación del circuito.</p>\n<p>🎨 Genially<br />Utilizaremos Genially para visualizar contenidos interactivos, instrucciones y explicaciones de las actividades.</p>\n<p>🎥 Flip<br />Esta herramienta permitirá grabar pequeñas reflexiones, explicaciones y retos relacionados con las actividades físicas realizadas.</p>\n<p>📝 Google Forms<br />Usaremos formularios digitales para realizar autoevaluaciones, registrar resultados y responder cuestionarios interactivos.</p>\n<p>⏱️ Temporizadores digitales<br />Ayudarán a controlar el tiempo de las estaciones y mejorar la organización del circuito.</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpr9fhoj-pzoyix476</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Organización del circuito</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Organización del circuito</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpr9fhoj-pzoyix476</odePageId>
+      <odeBlockId>block-mpr9fhom-0npxo1od6</odeBlockId>
+      <blockName>Organización del circuito</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpr9fhoj-pzoyix476</odePageId>
+          <odeBlockId>block-mpr9fhom-0npxo1od6</odeBlockId>
+          <odeIdeviceId>idevice-mpr9fhom-jyniljv8s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<h1 style="text-align: center;"><img src="{{context_path}}/content/resources/Organizacion_cooperativa_del_circuito_digital.png" alt="Alumnado de Educación Primaria organizado en grupos cooperativos realizando estaciones motrices con apoyo de códigos QR y herramientas digitales durante una sesión de Educación Física." title="Organización cooperativa del circuito digital" width="1774" height="887" /></h1>
+<h1 style="text-align: center;">Organización del circuito</h1>
+<p>El circuito estará organizado mediante estaciones cooperativas donde cada grupo deberá superar diferentes retos físicos utilizando herramientas digitales de apoyo.</p>
+<p>Cada equipo trabajará de forma autónoma siguiendo las instrucciones de cada estación y respetando las normas de funcionamiento.</p>
+<p>👥 Organización de grupos<br />El alumnado trabajará en pequeños grupos cooperativos.</p>
+<p>Cada miembro tendrá un rol diferente:</p>
+<p>Coordinador/a<br />Responsable del material<br />Encargado/a digital<br />Lector/a de instrucciones<br /><br />🏃 Funcionamiento del circuito<br />Escaneamos el código QR.<br />Leemos o visualizamos la actividad.<br />Realizamos el reto motriz.<br />Registramos los resultados.<br />Rotamos a la siguiente estación.<br /><br />📱 Materiales utilizados<br />Tablets<br />Códigos QR<br />Conos<br />Aros<br />Escaleras de coordinación<br />Cronómetros digitales<br />Colchonetas<br /><br />✅ Normas básicas<br />Respetamos los turnos.<br />Cuidamos el material.<br />Participamos activamente.<br />Ayudamos al grupo.<br />Seguimos las indicaciones del docente.</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<h1 style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Organizacion_cooperativa_del_circuito_digital.png\" alt=\"Alumnado de Educación Primaria organizado en grupos cooperativos realizando estaciones motrices con apoyo de códigos QR y herramientas digitales durante una sesión de Educación Física.\" title=\"Organización cooperativa del circuito digital\" width=\"1774\" height=\"887\" /></h1>\n<h1 style=\"text-align: center;\">Organización del circuito</h1>\n<p>El circuito estará organizado mediante estaciones cooperativas donde cada grupo deberá superar diferentes retos físicos utilizando herramientas digitales de apoyo.</p>\n<p>Cada equipo trabajará de forma autónoma siguiendo las instrucciones de cada estación y respetando las normas de funcionamiento.</p>\n<p>👥 Organización de grupos<br />El alumnado trabajará en pequeños grupos cooperativos.</p>\n<p>Cada miembro tendrá un rol diferente:</p>\n<p>Coordinador/a<br />Responsable del material<br />Encargado/a digital<br />Lector/a de instrucciones<br /><br />🏃 Funcionamiento del circuito<br />Escaneamos el código QR.<br />Leemos o visualizamos la actividad.<br />Realizamos el reto motriz.<br />Registramos los resultados.<br />Rotamos a la siguiente estación.<br /><br />📱 Materiales utilizados<br />Tablets<br />Códigos QR<br />Conos<br />Aros<br />Escaleras de coordinación<br />Cronómetros digitales<br />Colchonetas<br /><br />✅ Normas básicas<br />Respetamos los turnos.<br />Cuidamos el material.<br />Participamos activamente.<br />Ayudamos al grupo.<br />Seguimos las indicaciones del docente.</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpr9fhoj-kuentbrp0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpr9fhoj-kuentbrp0</odePageId>
+      <odeBlockId>block-mpr9fhom-53v2fhtim</odeBlockId>
+      <blockName>Línea temporal del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpr9fhoj-kuentbrp0</odePageId>
+          <odeBlockId>block-mpr9fhom-53v2fhtim</odeBlockId>
+          <odeIdeviceId>idevice-mpr9fhom-9kws6cyq1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;"><img src="{{context_path}}/content/resources/Secuencia_temporal_del_circuito_digital.png" alt="Infografía que representa las diferentes fases y sesiones del proyecto de Educación Física con integración tecnológica." title="Secuencia temporal del circuito digital" width="1774" height="887" /></h1>
+<h1 style="text-align: center;">Línea temporal del proyecto</h1>
+<p>El proyecto se desarrollará a lo largo de diferentes sesiones donde el alumnado irá superando retos motrices, utilizando herramientas digitales y trabajando de forma cooperativa.</p>
+<p>Cada fase del proyecto permitirá avanzar progresivamente desde la familiarización con las herramientas digitales hasta la realización autónoma de las estaciones y el producto final.</p>
+<p>Línea temporal elaborada en Canva:<br /><a href="https://canva.link/v5yweebx939ex2k">https://canva.link/v5yweebx939ex2k</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mpr9fhom-9kws6cyq1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Secuencia_temporal_del_circuito_digital.png\" alt=\"Infografía que representa las diferentes fases y sesiones del proyecto de Educación Física con integración tecnológica.\" title=\"Secuencia temporal del circuito digital\" width=\"1774\" height=\"887\" /></h1>\n<h1 style=\"text-align: center;\">Línea temporal del proyecto</h1>\n<p>El proyecto se desarrollará a lo largo de diferentes sesiones donde el alumnado irá superando retos motrices, utilizando herramientas digitales y trabajando de forma cooperativa.</p>\n<p>Cada fase del proyecto permitirá avanzar progresivamente desde la familiarización con las herramientas digitales hasta la realización autónoma de las estaciones y el producto final.</p>\n<p>Línea temporal elaborada en Canva:<br /><a href=\"https://canva.link/v5yweebx939ex2k\">https://canva.link/v5yweebx939ex2k</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpr9fhoj-wttt9tbu5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Estaciones del circuito</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Estaciones del circuito</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpr9fhoj-8dokk5b5y</odePageId>
+  <odeParentPageId>page-mpr9fhoj-wttt9tbu5</odeParentPageId>
+  <pageName>Estación 1 — Coordinación</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Estación 1 — Coordinación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpr9fhoj-8dokk5b5y</odePageId>
+      <odeBlockId>block-mpr9fhom-tfcabzb7a</odeBlockId>
+      <blockName>Estación 1 — Coordinación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpr9fhoj-8dokk5b5y</odePageId>
+          <odeBlockId>block-mpr9fhom-tfcabzb7a</odeBlockId>
+          <odeIdeviceId>idevice-mpr9fhom-0yf26y4ic</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<h1 style="text-align: center;">Estación 1 — Coordinación</h1>
+<p>En esta estación trabajaremos la coordinación motriz mediante diferentes desplazamientos y movimientos controlados utilizando apoyos visuales y retos digitales.</p>
+<p>El alumnado deberá superar diferentes ejercicios siguiendo las instrucciones mostradas mediante códigos QR y recursos interactivos.</p>
+<p><br />🎯 Objetivo<br />Mejorar la coordinación corporal y la precisión de movimientos.</p>
+<p><br />📱 ¿Qué debemos hacer?<br />Escanear el código QR.<br />Visualizar las instrucciones.<br />Realizar el recorrido coordinativo.<br />Completar el reto sin derribar materiales.<br />Registrar el resultado del equipo.<br /><br />🏃‍♂️ Materiales<br />Aros<br />Escalera de coordinación<br />Conos<br />Tablet<br />Código QR<br /><br />🤝 Trabajo cooperativo<br />Ayudamos a nuestros compañeros.<br />Respetamos los turnos.<br />Animamos al equipo.<br />Compartimos los dispositivos.<br /><br />✅ Reto final<br />Completar el circuito en el menor tiempo posible manteniendo una correcta coordinación de movimientos.</p>
+<p><img src="{{context_path}}/content/resources/Estacion_digital_de_coordinacion_motriz.png" alt="Alumnado de Educación Primaria realizando ejercicios de coordinación mediante circuitos con aros y escaleras mientras utilizan códigos QR y tablets para seguir instrucciones digitales." title="Estación digital de coordinación motriz" width="1774" height="887" /></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<h1 style=\"text-align: center;\">Estación 1 — Coordinación</h1>\n<p>En esta estación trabajaremos la coordinación motriz mediante diferentes desplazamientos y movimientos controlados utilizando apoyos visuales y retos digitales.</p>\n<p>El alumnado deberá superar diferentes ejercicios siguiendo las instrucciones mostradas mediante códigos QR y recursos interactivos.</p>\n<p><br />🎯 Objetivo<br />Mejorar la coordinación corporal y la precisión de movimientos.</p>\n<p><br />📱 ¿Qué debemos hacer?<br />Escanear el código QR.<br />Visualizar las instrucciones.<br />Realizar el recorrido coordinativo.<br />Completar el reto sin derribar materiales.<br />Registrar el resultado del equipo.<br /><br />🏃‍♂️ Materiales<br />Aros<br />Escalera de coordinación<br />Conos<br />Tablet<br />Código QR<br /><br />🤝 Trabajo cooperativo<br />Ayudamos a nuestros compañeros.<br />Respetamos los turnos.<br />Animamos al equipo.<br />Compartimos los dispositivos.<br /><br />✅ Reto final<br />Completar el circuito en el menor tiempo posible manteniendo una correcta coordinación de movimientos.</p>\n<p><img src=\"{{context_path}}/content/resources/Estacion_digital_de_coordinacion_motriz.png\" alt=\"Alumnado de Educación Primaria realizando ejercicios de coordinación mediante circuitos con aros y escaleras mientras utilizan códigos QR y tablets para seguir instrucciones digitales.\" title=\"Estación digital de coordinación motriz\" width=\"1774\" height=\"887\" /></p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpr9fhoj-yepojhrg0</odePageId>
+  <odeParentPageId>page-mpr9fhoj-wttt9tbu5</odeParentPageId>
+  <pageName>Estación 2 — Equilibrio</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Estación 2 — Equilibrio</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpr9fhoj-yepojhrg0</odePageId>
+      <odeBlockId>block-1780079638197-o0d5xfaka</odeBlockId>
+      <blockName>Estación 2 — Equilibrio</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpr9fhoj-yepojhrg0</odePageId>
+          <odeBlockId>block-1780079638197-o0d5xfaka</odeBlockId>
+          <odeIdeviceId>idevice-1780079638192-co6whj50m</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">Estación 2 — Equilibrio</h1>
+<p>En esta estación pondremos a prueba nuestra capacidad para mantener el equilibrio corporal mediante diferentes retos motrices que requerirán concentración, control postural y coordinación.</p>
+<p>Las instrucciones estarán disponibles mediante recursos digitales accesibles a través de códigos QR.</p>
+<p> <br />🎯 Objetivo<br />Mejorar el equilibrio estático y dinámico mediante actividades motrices adaptadas.</p>
+<p> <br />📱 ¿Qué debemos hacer?<br />Escanear el código QR.<br />Leer o visualizar las instrucciones.<br />Completar el recorrido de equilibrio.<br />Mantener el control corporal durante toda la actividad.<br />Registrar los resultados obtenidos.<br /> <br />🏃‍♂️ Materiales<br />Bancos suecos<br />Colchonetas<br />Líneas de equilibrio<br />Conos<br />Tablet<br />Código QR<br /> <br />🤝 Trabajo cooperativo<br />Observamos y ayudamos a nuestros compañeros.<br />Respetamos los turnos.<br />Compartimos estrategias para mejorar.<br />Animamos al equipo durante los retos.<br /> <br />✅ Reto final<br />Completar el recorrido de equilibrio sin perder la estabilidad ni tocar el suelo fuera de las zonas indicadas.</p>
+<p></p>
+<p><img src="{{context_path}}/content/resources/Estación digital de equilibrio corporal.png" title="Estación digital de equilibrio corporal" width="1774" height="887" alt="Alumnado de Educación Primaria realizando actividades de equilibrio sobre bancos y recorridos señalizados mientras utilizan tablets y códigos QR para consultar instrucciones y retos digitales." /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780079638192-co6whj50m","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">Estación 2 — Equilibrio</h1>\n<p>En esta estación pondremos a prueba nuestra capacidad para mantener el equilibrio corporal mediante diferentes retos motrices que requerirán concentración, control postural y coordinación.</p>\n<p>Las instrucciones estarán disponibles mediante recursos digitales accesibles a través de códigos QR.</p>\n<p> <br />🎯 Objetivo<br />Mejorar el equilibrio estático y dinámico mediante actividades motrices adaptadas.</p>\n<p> <br />📱 ¿Qué debemos hacer?<br />Escanear el código QR.<br />Leer o visualizar las instrucciones.<br />Completar el recorrido de equilibrio.<br />Mantener el control corporal durante toda la actividad.<br />Registrar los resultados obtenidos.<br /> <br />🏃‍♂️ Materiales<br />Bancos suecos<br />Colchonetas<br />Líneas de equilibrio<br />Conos<br />Tablet<br />Código QR<br /> <br />🤝 Trabajo cooperativo<br />Observamos y ayudamos a nuestros compañeros.<br />Respetamos los turnos.<br />Compartimos estrategias para mejorar.<br />Animamos al equipo durante los retos.<br /> <br />✅ Reto final<br />Completar el recorrido de equilibrio sin perder la estabilidad ni tocar el suelo fuera de las zonas indicadas.</p>\n<p></p>\n<p><img src=\"{{context_path}}/content/resources/Estación digital de equilibrio corporal.png\" title=\"Estación digital de equilibrio corporal\" width=\"1774\" height=\"887\" alt=\"Alumnado de Educación Primaria realizando actividades de equilibrio sobre bancos y recorridos señalizados mientras utilizan tablets y códigos QR para consultar instrucciones y retos digitales.\" /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpr9fhoj-baydb9djh</odePageId>
+  <odeParentPageId>page-mpr9fhoj-wttt9tbu5</odeParentPageId>
+  <pageName>Estación 3 — Cooperación</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Estación 3 — Cooperación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpr9fhoj-baydb9djh</odePageId>
+      <odeBlockId>block-1780079922607-956ybnvir</odeBlockId>
+      <blockName>Estación 3 — Cooperación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpr9fhoj-baydb9djh</odePageId>
+          <odeBlockId>block-1780079922607-956ybnvir</odeBlockId>
+          <odeIdeviceId>idevice-1780079922601-xw9xu21fp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">Estación 3 — Cooperación</h1>
+<p>En esta estación aprenderemos a trabajar en equipo para superar diferentes retos motrices donde la comunicación, la ayuda mutua y la coordinación entre compañeros serán fundamentales.</p>
+<p>Las actividades estarán apoyadas por recursos digitales accesibles mediante códigos QR.</p>
+<p> <br />🎯 Objetivo<br />Desarrollar habilidades de cooperación, comunicación y trabajo en equipo para resolver retos motrices compartidos.</p>
+<p> <br />📱 ¿Qué debemos hacer?<br />Escanear el código QR.<br />Leer o visualizar las instrucciones.<br />Organizar al equipo.<br />Resolver el reto cooperativo.<br />Registrar el resultado conseguido por el grupo.<br /> <br />🏃‍♂️ Materiales<br />Aros<br />Conos<br />Pelotas<br />Cuerdas<br />Tablet<br />Código QR<br /> <br />🤝 Trabajo cooperativo<br />Escuchamos las ideas de todos.<br />Tomamos decisiones en grupo.<br />Nos ayudamos mutuamente.<br />Respetamos las opiniones de los compañeros.<br /> <br />✅ Reto final</p>
+<p>Completar el desafío cooperativo sin dejar a ningún compañero atrás y logrando el objetivo común del equipo.</p>
+<p><img src="{{context_path}}/content/resources/Estación digital de cooperación y trabajo en equipo.png" title="Estación digital de cooperación y trabajo en equipo" width="1774" height="887" alt="Alumnado de Educación Primaria colaborando para resolver retos motrices en grupo mientras utilizan tablets y códigos QR para consultar instrucciones y actividades cooperativas." /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780079922601-xw9xu21fp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">Estación 3 — Cooperación</h1>\n<p>En esta estación aprenderemos a trabajar en equipo para superar diferentes retos motrices donde la comunicación, la ayuda mutua y la coordinación entre compañeros serán fundamentales.</p>\n<p>Las actividades estarán apoyadas por recursos digitales accesibles mediante códigos QR.</p>\n<p> <br />🎯 Objetivo<br />Desarrollar habilidades de cooperación, comunicación y trabajo en equipo para resolver retos motrices compartidos.</p>\n<p> <br />📱 ¿Qué debemos hacer?<br />Escanear el código QR.<br />Leer o visualizar las instrucciones.<br />Organizar al equipo.<br />Resolver el reto cooperativo.<br />Registrar el resultado conseguido por el grupo.<br /> <br />🏃‍♂️ Materiales<br />Aros<br />Conos<br />Pelotas<br />Cuerdas<br />Tablet<br />Código QR<br /> <br />🤝 Trabajo cooperativo<br />Escuchamos las ideas de todos.<br />Tomamos decisiones en grupo.<br />Nos ayudamos mutuamente.<br />Respetamos las opiniones de los compañeros.<br /> <br />✅ Reto final</p>\n<p>Completar el desafío cooperativo sin dejar a ningún compañero atrás y logrando el objetivo común del equipo.</p>\n<p><img src=\"{{context_path}}/content/resources/Estación digital de cooperación y trabajo en equipo.png\" title=\"Estación digital de cooperación y trabajo en equipo\" width=\"1774\" height=\"887\" alt=\"Alumnado de Educación Primaria colaborando para resolver retos motrices en grupo mientras utilizan tablets y códigos QR para consultar instrucciones y actividades cooperativas.\" /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpr9fhoj-oqa3092mk</odePageId>
+  <odeParentPageId>page-mpr9fhoj-wttt9tbu5</odeParentPageId>
+  <pageName>Estación 4 — Resistencia</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Estación 4 — Resistencia</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpr9fhoj-oqa3092mk</odePageId>
+      <odeBlockId>block-1780080344722-h2buux9zv</odeBlockId>
+      <blockName>Estación 4 — Resistencia</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpr9fhoj-oqa3092mk</odePageId>
+          <odeBlockId>block-1780080344722-h2buux9zv</odeBlockId>
+          <odeIdeviceId>idevice-1780080344716-6rmf1dn1l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">Estación 4 — Resistencia</h1>
+<p>En esta estación trabajaremos la resistencia física mediante retos motrices continuados donde será importante mantener un ritmo adecuado, controlar el esfuerzo y no rendirse.</p>
+<p>Las actividades estarán apoyadas por recursos digitales accesibles mediante códigos QR.</p>
+<p>🎯 Objetivo<br />Mejorar la resistencia aeróbica y la capacidad de esfuerzo mediante actividades motrices continuadas.</p>
+<p>📱 ¿Qué debemos hacer?<br />Escanear el código QR.<br />Leer o visualizar las instrucciones.<br />Realizar el circuito de resistencia.<br />Mantener un ritmo constante.<br />Registrar el resultado del equipo.<br />🏃‍♂️ Materiales<br />Conos<br />Picas<br />Aros<br />Cuerdas<br />Cronómetro<br />Tablet<br />Código QR<br />🤝 Trabajo cooperativo<br />Nos animamos y motivamos.<br />Respetamos el ritmo de cada compañero.<br />Colaboramos para mejorar el resultado.<br />Celebramos los logros del equipo.<br />✅ Reto final<br />Completar el circuito de resistencia en el menor tiempo posible sin detenernos y manteniendo un buen esfuerzo.</p>
+<p></p>
+<p><img src="{{context_path}}/content/resources/Estación digital de resistencia y superación personal.png" title="Estación digital de resistencia y superación personal" width="1774" height="887" alt="Alumnado de Educación Primaria realizando actividades de resistencia física mediante carreras, circuitos y desplazamientos continuados mientras utilizan tablets y códigos QR para consultar instrucciones, registrar resultados y superar retos motrices de forma cooperativa." /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780080344716-6rmf1dn1l","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">Estación 4 — Resistencia</h1>\n<p>En esta estación trabajaremos la resistencia física mediante retos motrices continuados donde será importante mantener un ritmo adecuado, controlar el esfuerzo y no rendirse.</p>\n<p>Las actividades estarán apoyadas por recursos digitales accesibles mediante códigos QR.</p>\n<p>🎯 Objetivo<br />Mejorar la resistencia aeróbica y la capacidad de esfuerzo mediante actividades motrices continuadas.</p>\n<p>📱 ¿Qué debemos hacer?<br />Escanear el código QR.<br />Leer o visualizar las instrucciones.<br />Realizar el circuito de resistencia.<br />Mantener un ritmo constante.<br />Registrar el resultado del equipo.<br />🏃‍♂️ Materiales<br />Conos<br />Picas<br />Aros<br />Cuerdas<br />Cronómetro<br />Tablet<br />Código QR<br />🤝 Trabajo cooperativo<br />Nos animamos y motivamos.<br />Respetamos el ritmo de cada compañero.<br />Colaboramos para mejorar el resultado.<br />Celebramos los logros del equipo.<br />✅ Reto final<br />Completar el circuito de resistencia en el menor tiempo posible sin detenernos y manteniendo un buen esfuerzo.</p>\n<p></p>\n<p><img src=\"{{context_path}}/content/resources/Estación digital de resistencia y superación personal.png\" title=\"Estación digital de resistencia y superación personal\" width=\"1774\" height=\"887\" alt=\"Alumnado de Educación Primaria realizando actividades de resistencia física mediante carreras, circuitos y desplazamientos continuados mientras utilizan tablets y códigos QR para consultar instrucciones, registrar resultados y superar retos motrices de forma cooperativa.\" /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpr9fhoj-1ni7isx05</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final del alumnado</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final del alumnado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpr9fhoj-1ni7isx05</odePageId>
+      <odeBlockId>block-1780080700551-sep7lfg26</odeBlockId>
+      <blockName>Producto final del alumnado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpr9fhoj-1ni7isx05</odePageId>
+          <odeBlockId>block-1780080700551-sep7lfg26</odeBlockId>
+          <odeIdeviceId>idevice-1780080700543-bt5u2e00t</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;"><img src="{{context_path}}/content/resources/Creando nuestro propio circuito digital.png" title="Creando nuestro propio circuito digital" width="1854" height="741" alt="Alumnado de Educación Primaria diseñando y presentando estaciones motrices mediante herramientas digitales, trabajo cooperativo y recursos interactivos para crear un circuito deportivo innovador." /></h1>
+<h1 style="text-align: center;">Producto final del alumnado</h1>
+<p>A lo largo del proyecto hemos aprendido a utilizar diferentes herramientas digitales para mejorar nuestra autonomía, trabajar en equipo y superar retos motrices.</p>
+<p>Ahora llega el momento de demostrar todo lo aprendido.</p>
+<p>Cada grupo cooperativo deberá diseñar y presentar una nueva estación del circuito utilizando recursos digitales y materiales deportivos.</p>
+<p> <br />🎯 ¿Cuál será nuestro reto?<br />Diseñar una estación motriz original que pueda ser utilizada por otros compañeros y compañeras del centro.</p>
+<p>La estación deberá combinar:</p>
+<p>Actividad física.<br />Trabajo cooperativo.<br />Uso de herramientas digitales.<br />Instrucciones claras y accesibles.<br /> <br />💻 Herramientas digitales que podemos utilizar<br />Códigos QR.<br />Genially.<br />Canva.<br />Vídeos explicativos.<br />Google Forms.<br />Tablets.<br /> <br />🏃 Elementos que debe incluir la estación<br />1️⃣ Nombre de la estación<br />Crear un nombre atractivo para el reto.</p>
+<p>2️⃣ Objetivo<br />Explicar qué habilidad física se trabaja.</p>
+<p>3️⃣ Materiales<br />Indicar todos los materiales necesarios.</p>
+<p>4️⃣ Desarrollo<br />Explicar paso a paso cómo realizar la actividad.</p>
+<p>5️⃣ Recurso digital<br />Incorporar al menos una herramienta digital.</p>
+<p>6️⃣ Reto final<br />Proponer un desafío para el resto de participantes.</p>
+<p> <br />🤝 Trabajo cooperativo<br />Todos los miembros del equipo participarán en:</p>
+<p>La planificación.<br />La preparación de materiales.<br />La creación del recurso digital.<br />La presentación final.<br /> <br />🎤 Presentación final<br />Cada grupo presentará su estación al resto de la clase explicando:</p>
+<p>Cómo funciona.<br />Qué habilidades desarrolla.<br />Qué recurso digital ha utilizado.<br />Qué han aprendido durante el proceso.<br /> <br />🌟 Producto final esperado<br />El resultado será un Circuito Activo con Integración Tecnológica diseñado por el propio alumnado, donde cada grupo habrá creado una estación original combinando actividad física, creatividad y competencia digital.</p>
+<p><img src="{{context_path}}/content/resources/Ejemplo de estación creada por el alumnado.png" title="Ejemplo de estación creada por el alumnado" width="1536" height="1024" alt="Infografía de ejemplo elaborada por alumnado de Educación Primaria que muestra el diseño completo de una estación motriz. Incluye el nombre de la estación, objetivo, materiales, desarrollo de la actividad, recurso digital mediante código QR, reto final y trabajo cooperativo, sirviendo como modelo para la creación del producto final del proyecto" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780080700543-bt5u2e00t","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Creando nuestro propio circuito digital.png\" title=\"Creando nuestro propio circuito digital\" width=\"1854\" height=\"741\" alt=\"Alumnado de Educación Primaria diseñando y presentando estaciones motrices mediante herramientas digitales, trabajo cooperativo y recursos interactivos para crear un circuito deportivo innovador.\" /></h1>\n<h1 style=\"text-align: center;\">Producto final del alumnado</h1>\n<p>A lo largo del proyecto hemos aprendido a utilizar diferentes herramientas digitales para mejorar nuestra autonomía, trabajar en equipo y superar retos motrices.</p>\n<p>Ahora llega el momento de demostrar todo lo aprendido.</p>\n<p>Cada grupo cooperativo deberá diseñar y presentar una nueva estación del circuito utilizando recursos digitales y materiales deportivos.</p>\n<p> <br />🎯 ¿Cuál será nuestro reto?<br />Diseñar una estación motriz original que pueda ser utilizada por otros compañeros y compañeras del centro.</p>\n<p>La estación deberá combinar:</p>\n<p>Actividad física.<br />Trabajo cooperativo.<br />Uso de herramientas digitales.<br />Instrucciones claras y accesibles.<br /> <br />💻 Herramientas digitales que podemos utilizar<br />Códigos QR.<br />Genially.<br />Canva.<br />Vídeos explicativos.<br />Google Forms.<br />Tablets.<br /> <br />🏃 Elementos que debe incluir la estación<br />1️⃣ Nombre de la estación<br />Crear un nombre atractivo para el reto.</p>\n<p>2️⃣ Objetivo<br />Explicar qué habilidad física se trabaja.</p>\n<p>3️⃣ Materiales<br />Indicar todos los materiales necesarios.</p>\n<p>4️⃣ Desarrollo<br />Explicar paso a paso cómo realizar la actividad.</p>\n<p>5️⃣ Recurso digital<br />Incorporar al menos una herramienta digital.</p>\n<p>6️⃣ Reto final<br />Proponer un desafío para el resto de participantes.</p>\n<p> <br />🤝 Trabajo cooperativo<br />Todos los miembros del equipo participarán en:</p>\n<p>La planificación.<br />La preparación de materiales.<br />La creación del recurso digital.<br />La presentación final.<br /> <br />🎤 Presentación final<br />Cada grupo presentará su estación al resto de la clase explicando:</p>\n<p>Cómo funciona.<br />Qué habilidades desarrolla.<br />Qué recurso digital ha utilizado.<br />Qué han aprendido durante el proceso.<br /> <br />🌟 Producto final esperado<br />El resultado será un Circuito Activo con Integración Tecnológica diseñado por el propio alumnado, donde cada grupo habrá creado una estación original combinando actividad física, creatividad y competencia digital.</p>\n<p><img src=\"{{context_path}}/content/resources/Ejemplo de estación creada por el alumnado.png\" title=\"Ejemplo de estación creada por el alumnado\" width=\"1536\" height=\"1024\" alt=\"Infografía de ejemplo elaborada por alumnado de Educación Primaria que muestra el diseño completo de una estación motriz. Incluye el nombre de la estación, objetivo, materiales, desarrollo de la actividad, recurso digital mediante código QR, reto final y trabajo cooperativo, sirviendo como modelo para la creación del producto final del proyecto\" /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpr9fhoj-he8c7e3dv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpr9fhoj-he8c7e3dv</odePageId>
+      <odeBlockId>block-1780081346513-s52f25v3o</odeBlockId>
+      <blockName>Evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpr9fhoj-he8c7e3dv</odePageId>
+          <odeBlockId>block-1780081346513-s52f25v3o</odeBlockId>
+          <odeIdeviceId>idevice-1780081346507-2msha2jvo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">Evaluación</h1>
+<p>La evaluación formará parte de todo el proceso de aprendizaje y nos permitirá conocer nuestros progresos, identificar aspectos de mejora y valorar el trabajo realizado durante el proyecto.</p>
+<p>No solo evaluaremos los resultados obtenidos, sino también la participación, la cooperación, el esfuerzo, la autonomía y el uso responsable de las herramientas digitales.</p>
+<p> <br />🎯 ¿Qué vamos a evaluar?<br />Participación activa.<br />Trabajo cooperativo.<br />Habilidades motrices.<br />Competencia digital.<br />Autonomía y responsabilidad.<br />Diseño del producto final.<br /> <br />📝 Instrumentos de evaluación<br />Para evaluar el proyecto utilizaremos diferentes herramientas:</p>
+<p>📋 Rúbrica<br />Permitirá valorar el trabajo realizado en cada una de las actividades y en el producto final.</p>
+<p>✅ Lista de cotejo<br />Nos ayudará a comprobar si hemos completado correctamente cada una de las tareas propuestas.</p>
+<p>🙋 Autoevaluación<br />Cada alumno reflexionará sobre su propio aprendizaje y participación.</p>
+<p>🤝 Coevaluación<br />Los compañeros podrán valorar el trabajo realizado por los demás equipos de forma respetuosa y constructiva.</p>
+<p>💻 Evaluación digital<br />Se utilizarán formularios digitales para recoger información y evidencias del aprendizaje.</p>
+<p> <br />🌟 ¿Por qué evaluamos?<br />La evaluación nos ayuda a mejorar, aprender de nuestros errores y reconocer nuestros logros durante todo el proyecto.</p>
+<p><img src="{{context_path}}/content/resources/Evaluamos para aprender y mejorar.png" title="Evaluamos para aprender y mejorar" width="1717" height="916" alt="Alumnado de Educación Primaria utilizando rúbricas, listas de cotejo y herramientas digitales para reflexionar sobre su aprendizaje, valorar el trabajo cooperativo y registrar evidencias del proyecto." /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780081346507-2msha2jvo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">Evaluación</h1>\n<p>La evaluación formará parte de todo el proceso de aprendizaje y nos permitirá conocer nuestros progresos, identificar aspectos de mejora y valorar el trabajo realizado durante el proyecto.</p>\n<p>No solo evaluaremos los resultados obtenidos, sino también la participación, la cooperación, el esfuerzo, la autonomía y el uso responsable de las herramientas digitales.</p>\n<p> <br />🎯 ¿Qué vamos a evaluar?<br />Participación activa.<br />Trabajo cooperativo.<br />Habilidades motrices.<br />Competencia digital.<br />Autonomía y responsabilidad.<br />Diseño del producto final.<br /> <br />📝 Instrumentos de evaluación<br />Para evaluar el proyecto utilizaremos diferentes herramientas:</p>\n<p>📋 Rúbrica<br />Permitirá valorar el trabajo realizado en cada una de las actividades y en el producto final.</p>\n<p>✅ Lista de cotejo<br />Nos ayudará a comprobar si hemos completado correctamente cada una de las tareas propuestas.</p>\n<p>🙋 Autoevaluación<br />Cada alumno reflexionará sobre su propio aprendizaje y participación.</p>\n<p>🤝 Coevaluación<br />Los compañeros podrán valorar el trabajo realizado por los demás equipos de forma respetuosa y constructiva.</p>\n<p>💻 Evaluación digital<br />Se utilizarán formularios digitales para recoger información y evidencias del aprendizaje.</p>\n<p> <br />🌟 ¿Por qué evaluamos?<br />La evaluación nos ayuda a mejorar, aprender de nuestros errores y reconocer nuestros logros durante todo el proyecto.</p>\n<p><img src=\"{{context_path}}/content/resources/Evaluamos para aprender y mejorar.png\" title=\"Evaluamos para aprender y mejorar\" width=\"1717\" height=\"916\" alt=\"Alumnado de Educación Primaria utilizando rúbricas, listas de cotejo y herramientas digitales para reflexionar sobre su aprendizaje, valorar el trabajo cooperativo y registrar evidencias del proyecto.\" /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780081804708-zib0kp32w</odePageId>
+  <odeParentPageId>page-mpr9fhoj-he8c7e3dv</odeParentPageId>
+  <pageName>Rúbrica del proyecto</pageName>
+  <odeNavStructureOrder>16</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Rúbrica del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780081804708-zib0kp32w</odePageId>
+      <odeBlockId>block-1780081854916-mop719gml</odeBlockId>
+      <blockName>Rúbrica del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780081804708-zib0kp32w</odePageId>
+          <odeBlockId>block-1780081854916-mop719gml</odeBlockId>
+          <odeIdeviceId>idevice-1780081854912-vgl4ae5sx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">Rúbrica del proyecto</h1>
+<p>La siguiente rúbrica permitirá valorar el trabajo realizado durante el desarrollo del proyecto y la elaboración del producto final.</p>
+<p>Se tendrán en cuenta tanto los aprendizajes adquiridos como la participación, la cooperación y el uso responsable de las herramientas digitales.</p>
+<p>Rúbrica del proyecto<br />La rúbrica servirá para valorar el trabajo realizado durante el proyecto y el producto final elaborado por cada equipo.</p>
+<p>1. Participación en las actividades<br />Excelente: participa activamente en todas las actividades.<br />Adecuado: participa habitualmente.<br />En proceso: participa de forma irregular.<br />Necesita mejorar: participa muy poco o no participa.</p>
+<p>2. Trabajo cooperativo<br />Excelente: colabora, ayuda y respeta siempre al grupo.<br />Adecuado: colabora de forma adecuada.<br />En proceso: necesita ayuda para colaborar.<br />Necesita mejorar: presenta dificultades para trabajar en equipo.</p>
+<p>3. Habilidades motrices<br />Excelente: realiza correctamente los retos motrices.<br />Adecuado: realiza la mayoría de los retos correctamente.<br />En proceso: presenta algunas dificultades.<br />Necesita mejorar: necesita apoyo constante.</p>
+<p>4. Uso de herramientas digitales<br />Excelente: utiliza correctamente las herramientas digitales.<br />Adecuado: utiliza adecuadamente la mayoría de herramientas.<br />En proceso: necesita ayuda en algunas ocasiones.<br />Necesita mejorar: presenta muchas dificultades en su uso.</p>
+<p>5. Producto final<br />Excelente: la estación creada es completa, original y funcional.<br />Adecuado: la estación cumple los requisitos principales.<br />En proceso: la estación presenta aspectos incompletos.<br />Necesita mejorar: no cumple los requisitos mínimos.</p>
+<p>6. Exposición final<br />Excelente: explica claramente el trabajo realizado.<br />Adecuado: explica correctamente la mayor parte del trabajo.<br />En proceso: presenta dificultades en la exposición.<br />Necesita mejorar: no consigue explicar adecuadamente el trabajo.</p>
+<p></p>
+<p>🎯 ¿Para qué sirve esta rúbrica?<br />Esta rúbrica ayudará al alumnado a conocer qué aspectos serán evaluados y permitirá valorar tanto el proceso de aprendizaje como el producto final desarrollado durante el proyecto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780081854912-vgl4ae5sx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">Rúbrica del proyecto</h1>\n<p>La siguiente rúbrica permitirá valorar el trabajo realizado durante el desarrollo del proyecto y la elaboración del producto final.</p>\n<p>Se tendrán en cuenta tanto los aprendizajes adquiridos como la participación, la cooperación y el uso responsable de las herramientas digitales.</p>\n<p>Rúbrica del proyecto<br />La rúbrica servirá para valorar el trabajo realizado durante el proyecto y el producto final elaborado por cada equipo.</p>\n<p>1. Participación en las actividades<br />Excelente: participa activamente en todas las actividades.<br />Adecuado: participa habitualmente.<br />En proceso: participa de forma irregular.<br />Necesita mejorar: participa muy poco o no participa.</p>\n<p>2. Trabajo cooperativo<br />Excelente: colabora, ayuda y respeta siempre al grupo.<br />Adecuado: colabora de forma adecuada.<br />En proceso: necesita ayuda para colaborar.<br />Necesita mejorar: presenta dificultades para trabajar en equipo.</p>\n<p>3. Habilidades motrices<br />Excelente: realiza correctamente los retos motrices.<br />Adecuado: realiza la mayoría de los retos correctamente.<br />En proceso: presenta algunas dificultades.<br />Necesita mejorar: necesita apoyo constante.</p>\n<p>4. Uso de herramientas digitales<br />Excelente: utiliza correctamente las herramientas digitales.<br />Adecuado: utiliza adecuadamente la mayoría de herramientas.<br />En proceso: necesita ayuda en algunas ocasiones.<br />Necesita mejorar: presenta muchas dificultades en su uso.</p>\n<p>5. Producto final<br />Excelente: la estación creada es completa, original y funcional.<br />Adecuado: la estación cumple los requisitos principales.<br />En proceso: la estación presenta aspectos incompletos.<br />Necesita mejorar: no cumple los requisitos mínimos.</p>\n<p>6. Exposición final<br />Excelente: explica claramente el trabajo realizado.<br />Adecuado: explica correctamente la mayor parte del trabajo.<br />En proceso: presenta dificultades en la exposición.<br />Necesita mejorar: no consigue explicar adecuadamente el trabajo.</p>\n<p></p>\n<p>🎯 ¿Para qué sirve esta rúbrica?<br />Esta rúbrica ayudará al alumnado a conocer qué aspectos serán evaluados y permitirá valorar tanto el proceso de aprendizaje como el producto final desarrollado durante el proyecto.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780081818583-t8bxiombb</odePageId>
+  <odeParentPageId>page-mpr9fhoj-he8c7e3dv</odeParentPageId>
+  <pageName>Lista de cotejo</pageName>
+  <odeNavStructureOrder>17</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Lista de cotejo</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780081818583-t8bxiombb</odePageId>
+      <odeBlockId>block-1780082084802-cm4ggmp66</odeBlockId>
+      <blockName>Lista de cotejo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780081818583-t8bxiombb</odePageId>
+          <odeBlockId>block-1780082084802-cm4ggmp66</odeBlockId>
+          <odeIdeviceId>idevice-1780082084796-1jqjlzvdp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">Lista de cotejo</h1>
+<p>La lista de cotejo permitirá realizar un seguimiento continuo del trabajo desarrollado durante las diferentes sesiones del proyecto.</p>
+<p>A través de este instrumento se observarán aspectos relacionados con la participación, la cooperación, la autonomía y el uso responsable de las herramientas digitales.</p>
+<p> <br />✅ Aspectos observados<br />🏃 Participación activa<br />Participa en las actividades propuestas.<br />Se implica en los retos del circuito.<br />🤝 Trabajo cooperativo<br />Colabora con su grupo.<br />Respeta los turnos de participación.<br />Ayuda a sus compañeros cuando lo necesitan.<br />📱 Competencia digital<br />Utiliza correctamente las herramientas digitales.<br />Sigue las instrucciones de los códigos QR.<br />Hace un uso responsable de los dispositivos.<br />🎯 Autonomía y responsabilidad<br />Cumple las tareas asignadas.<br />Respeta las normas del proyecto.<br />Cuida el material utilizado.<br /> <br />📋 Registro de observación<br />Para cada uno de los aspectos anteriores se utilizarán tres niveles de valoración:</p>
+<p>✅ Sí<br />🟡 En proceso<br />❌ No</p>
+<p> <br />🌟 Finalidad<br />La lista de cotejo permitirá identificar fortalezas, detectar dificultades y adaptar las actividades a las necesidades del alumnado durante el desarrollo del proyecto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780082084796-1jqjlzvdp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">Lista de cotejo</h1>\n<p>La lista de cotejo permitirá realizar un seguimiento continuo del trabajo desarrollado durante las diferentes sesiones del proyecto.</p>\n<p>A través de este instrumento se observarán aspectos relacionados con la participación, la cooperación, la autonomía y el uso responsable de las herramientas digitales.</p>\n<p> <br />✅ Aspectos observados<br />🏃 Participación activa<br />Participa en las actividades propuestas.<br />Se implica en los retos del circuito.<br />🤝 Trabajo cooperativo<br />Colabora con su grupo.<br />Respeta los turnos de participación.<br />Ayuda a sus compañeros cuando lo necesitan.<br />📱 Competencia digital<br />Utiliza correctamente las herramientas digitales.<br />Sigue las instrucciones de los códigos QR.<br />Hace un uso responsable de los dispositivos.<br />🎯 Autonomía y responsabilidad<br />Cumple las tareas asignadas.<br />Respeta las normas del proyecto.<br />Cuida el material utilizado.<br /> <br />📋 Registro de observación<br />Para cada uno de los aspectos anteriores se utilizarán tres niveles de valoración:</p>\n<p>✅ Sí<br />🟡 En proceso<br />❌ No</p>\n<p> <br />🌟 Finalidad<br />La lista de cotejo permitirá identificar fortalezas, detectar dificultades y adaptar las actividades a las necesidades del alumnado durante el desarrollo del proyecto.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780081830552-1cnpns59s</odePageId>
+  <odeParentPageId>page-mpr9fhoj-he8c7e3dv</odeParentPageId>
+  <pageName>Cuestionario digital</pageName>
+  <odeNavStructureOrder>18</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Cuestionario digital</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780081830552-1cnpns59s</odePageId>
+      <odeBlockId>block-1780082123722-nhg29huvz</odeBlockId>
+      <blockName>Cuestionario digital</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780081830552-1cnpns59s</odePageId>
+          <odeBlockId>block-1780082123722-nhg29huvz</odeBlockId>
+          <odeIdeviceId>idevice-1780082123717-vdnmpy2pf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">Cuestionario digital</h1>
+<p></p>
+<p>El cuestionario digital permitirá recoger información sobre los conocimientos adquiridos durante el proyecto y comprobar la evolución del alumnado desde el inicio hasta la finalización de las actividades.</p>
+<p>Se realizará mediante Google Forms y servirá como herramienta de evaluación inicial y final.</p>
+<p> <br />🎯 ¿Qué vamos a evaluar?<br />Conocimientos sobre actividad física saludable.<br />Comprensión de las actividades del circuito.<br />Uso responsable de las herramientas digitales.<br />Trabajo cooperativo.<br />Autonomía durante el desarrollo de las estaciones.<br /> <br />💻 Herramienta utilizada<br />Google Forms.</p>
+<p>Esta herramienta permitirá recoger automáticamente las respuestas del alumnado y analizar posteriormente los resultados mediante gráficos y tablas.</p>
+<p> <br />📝 Ejemplos de preguntas<br />1. ¿Para qué sirven los códigos QR en nuestro circuito?<br />Para acceder a las instrucciones.<br />Para jugar únicamente.<br />Para decorar las estaciones.<br /> <br />2. ¿Qué debemos hacer si tenemos una duda durante una actividad?<br />Pedir ayuda al grupo o al docente.<br />Ignorar la actividad.<br />Abandonar el reto.<br /> <br />3. ¿Por qué es importante trabajar en equipo?<br />Porque facilita la cooperación y el aprendizaje.<br />Porque terminamos antes sin colaborar.<br />Porque no necesitamos respetar normas.<br /> <br />4. ¿Qué herramienta digital hemos utilizado para acceder a las actividades?<br />Tablet.<br />Balón.<br />Cono.<br /> <br />5. ¿Qué hemos aprendido durante el proyecto?<br />A combinar actividad física y tecnología de forma responsable.<br />Solo a utilizar dispositivos digitales.<br />Solo a realizar ejercicios físicos.<br /> <br />📊 ¿Para qué sirve este cuestionario?<br />Los resultados permitirán:</p>
+<p>Detectar dificultades.<br />Comprobar aprendizajes.<br />Valorar la evolución del alumnado.<br />Mejorar futuras propuestas de aprendizaje.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780082123717-vdnmpy2pf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">Cuestionario digital</h1>\n<p></p>\n<p>El cuestionario digital permitirá recoger información sobre los conocimientos adquiridos durante el proyecto y comprobar la evolución del alumnado desde el inicio hasta la finalización de las actividades.</p>\n<p>Se realizará mediante Google Forms y servirá como herramienta de evaluación inicial y final.</p>\n<p> <br />🎯 ¿Qué vamos a evaluar?<br />Conocimientos sobre actividad física saludable.<br />Comprensión de las actividades del circuito.<br />Uso responsable de las herramientas digitales.<br />Trabajo cooperativo.<br />Autonomía durante el desarrollo de las estaciones.<br /> <br />💻 Herramienta utilizada<br />Google Forms.</p>\n<p>Esta herramienta permitirá recoger automáticamente las respuestas del alumnado y analizar posteriormente los resultados mediante gráficos y tablas.</p>\n<p> <br />📝 Ejemplos de preguntas<br />1. ¿Para qué sirven los códigos QR en nuestro circuito?<br />Para acceder a las instrucciones.<br />Para jugar únicamente.<br />Para decorar las estaciones.<br /> <br />2. ¿Qué debemos hacer si tenemos una duda durante una actividad?<br />Pedir ayuda al grupo o al docente.<br />Ignorar la actividad.<br />Abandonar el reto.<br /> <br />3. ¿Por qué es importante trabajar en equipo?<br />Porque facilita la cooperación y el aprendizaje.<br />Porque terminamos antes sin colaborar.<br />Porque no necesitamos respetar normas.<br /> <br />4. ¿Qué herramienta digital hemos utilizado para acceder a las actividades?<br />Tablet.<br />Balón.<br />Cono.<br /> <br />5. ¿Qué hemos aprendido durante el proyecto?<br />A combinar actividad física y tecnología de forma responsable.<br />Solo a utilizar dispositivos digitales.<br />Solo a realizar ejercicios físicos.<br /> <br />📊 ¿Para qué sirve este cuestionario?<br />Los resultados permitirán:</p>\n<p>Detectar dificultades.<br />Comprobar aprendizajes.<br />Valorar la evolución del alumnado.<br />Mejorar futuras propuestas de aprendizaje.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpr9fhoj-cy9c5jcup</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>14</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780082206262-nbs3yb61g</odePageId>
+  <odeParentPageId>page-mpr9fhoj-cy9c5jcup</odeParentPageId>
+  <pageName>Datos generales</pageName>
+  <odeNavStructureOrder>19</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Datos generales</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780082206262-nbs3yb61g</odePageId>
+      <odeBlockId>block-1780082269941-x1bzd6wi5</odeBlockId>
+      <blockName>Datos generales</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780082206262-nbs3yb61g</odePageId>
+          <odeBlockId>block-1780082269941-x1bzd6wi5</odeBlockId>
+          <odeIdeviceId>idevice-1780082269934-rx1wqpgdk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Datos generales del proyecto<br /></p>
+<p>Título<br />Circuito Activo con Integración Tecnológica en Educación Física</p>
+<p>Etapa<br />Educación Primaria</p>
+<p>Nivel<br />5.º y 6.º de Educación Primaria</p>
+<p>Área principal<br />Educación Física</p>
+<p>Áreas vinculadas<br />Competencia Digital<br />Educación en Valores Cívicos y Éticos<br />Temporalización<br />2-3 sesiones de 45 a 60 minutos.</p>
+<p>Agrupamientos<br />Gran grupo<br />Pequeños grupos cooperativos<br />Trabajo individual<br />Recursos<br />Tablets<br />Códigos QR<br />Genially<br />Google Forms<br />Material deportivo diverso<br />Producto final<br />Diseño y presentación de una estación motriz con integración de herramientas digitales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780082269934-rx1wqpgdk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Datos generales del proyecto<br /></p>\n<p>Título<br />Circuito Activo con Integración Tecnológica en Educación Física</p>\n<p>Etapa<br />Educación Primaria</p>\n<p>Nivel<br />5.º y 6.º de Educación Primaria</p>\n<p>Área principal<br />Educación Física</p>\n<p>Áreas vinculadas<br />Competencia Digital<br />Educación en Valores Cívicos y Éticos<br />Temporalización<br />2-3 sesiones de 45 a 60 minutos.</p>\n<p>Agrupamientos<br />Gran grupo<br />Pequeños grupos cooperativos<br />Trabajo individual<br />Recursos<br />Tablets<br />Códigos QR<br />Genially<br />Google Forms<br />Material deportivo diverso<br />Producto final<br />Diseño y presentación de una estación motriz con integración de herramientas digitales.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780082216832-4u1s5ayro</odePageId>
+  <odeParentPageId>page-mpr9fhoj-cy9c5jcup</odeParentPageId>
+  <pageName>Metodología</pageName>
+  <odeNavStructureOrder>20</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodología</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780082216832-4u1s5ayro</odePageId>
+      <odeBlockId>block-1780082290904-gc1spbmyu</odeBlockId>
+      <blockName>Metodología</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780082216832-4u1s5ayro</odePageId>
+          <odeBlockId>block-1780082290904-gc1spbmyu</odeBlockId>
+          <odeIdeviceId>idevice-1780082290902-emjwi643a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">Metodología</h1>
+<p>Este proyecto se fundamenta en el uso de metodologías activas que sitúan al alumnado como protagonista de su propio aprendizaje. A través de experiencias prácticas, dinámicas y significativas, se pretende favorecer la participación, la autonomía y el desarrollo de la competencia digital en un contexto real de Educación Física.</p>
+<p> <br />🏃 Aprendizaje basado en retos<br />Las actividades se organizan mediante estaciones que plantean diferentes desafíos motrices. El alumnado deberá resolver los retos propuestos utilizando sus habilidades físicas, la cooperación y los recursos digitales disponibles.</p>
+<p> <br />🤝 Aprendizaje cooperativo<br />El trabajo se desarrolla en pequeños grupos cooperativos donde cada integrante asume un rol específico:</p>
+<p>Coordinador/a.<br />Responsable del material.<br />Encargado/a digital.<br />Lector/a de instrucciones.<br />Esta organización favorece la participación activa, la responsabilidad compartida y la ayuda entre iguales.</p>
+<p> <br />💻 Integración de la competencia digital<br />Las tecnologías digitales se incorporan como herramientas de aprendizaje y no como un fin en sí mismas.</p>
+<p>Durante el proyecto el alumnado utilizará:</p>
+<p>Códigos QR.<br />Tablets.<br />Genially.<br />Google Forms.<br />Recursos audiovisuales.<br />Estas herramientas permiten acceder a instrucciones, registrar resultados, realizar autoevaluaciones y favorecer la autonomía durante el desarrollo de las actividades.</p>
+<p> <br />🎯 Aprendizaje significativo<br />Las tareas propuestas están relacionadas con situaciones reales y cercanas al alumnado, favoreciendo la conexión entre los aprendizajes adquiridos y su aplicación práctica.</p>
+<p>La combinación de actividad física, tecnología y trabajo cooperativo contribuye a aumentar la motivación y la implicación del alumnado.</p>
+<p> <br />🔄 Evaluación continua<br />La evaluación se desarrolla a lo largo de todo el proyecto mediante:</p>
+<p>Observación directa.<br />Rúbricas.<br />Listas de cotejo.<br />Cuestionarios digitales.<br />Autoevaluación.<br />Coevaluación.<br />De este modo, la evaluación se convierte en una herramienta para mejorar el aprendizaje y no únicamente para calificar los resultados.</p>
+<p> <br />🌟 Papel del docente<br />El docente actúa como guía y facilitador del aprendizaje, organizando los recursos, orientando el trabajo de los grupos y proporcionando apoyo cuando sea necesario.</p>
+<p>Su función principal es crear situaciones de aprendizaje que permitan al alumnado desarrollar competencias, resolver problemas y construir conocimientos de forma activa.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780082290902-emjwi643a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">Metodología</h1>\n<p>Este proyecto se fundamenta en el uso de metodologías activas que sitúan al alumnado como protagonista de su propio aprendizaje. A través de experiencias prácticas, dinámicas y significativas, se pretende favorecer la participación, la autonomía y el desarrollo de la competencia digital en un contexto real de Educación Física.</p>\n<p> <br />🏃 Aprendizaje basado en retos<br />Las actividades se organizan mediante estaciones que plantean diferentes desafíos motrices. El alumnado deberá resolver los retos propuestos utilizando sus habilidades físicas, la cooperación y los recursos digitales disponibles.</p>\n<p> <br />🤝 Aprendizaje cooperativo<br />El trabajo se desarrolla en pequeños grupos cooperativos donde cada integrante asume un rol específico:</p>\n<p>Coordinador/a.<br />Responsable del material.<br />Encargado/a digital.<br />Lector/a de instrucciones.<br />Esta organización favorece la participación activa, la responsabilidad compartida y la ayuda entre iguales.</p>\n<p> <br />💻 Integración de la competencia digital<br />Las tecnologías digitales se incorporan como herramientas de aprendizaje y no como un fin en sí mismas.</p>\n<p>Durante el proyecto el alumnado utilizará:</p>\n<p>Códigos QR.<br />Tablets.<br />Genially.<br />Google Forms.<br />Recursos audiovisuales.<br />Estas herramientas permiten acceder a instrucciones, registrar resultados, realizar autoevaluaciones y favorecer la autonomía durante el desarrollo de las actividades.</p>\n<p> <br />🎯 Aprendizaje significativo<br />Las tareas propuestas están relacionadas con situaciones reales y cercanas al alumnado, favoreciendo la conexión entre los aprendizajes adquiridos y su aplicación práctica.</p>\n<p>La combinación de actividad física, tecnología y trabajo cooperativo contribuye a aumentar la motivación y la implicación del alumnado.</p>\n<p> <br />🔄 Evaluación continua<br />La evaluación se desarrolla a lo largo de todo el proyecto mediante:</p>\n<p>Observación directa.<br />Rúbricas.<br />Listas de cotejo.<br />Cuestionarios digitales.<br />Autoevaluación.<br />Coevaluación.<br />De este modo, la evaluación se convierte en una herramienta para mejorar el aprendizaje y no únicamente para calificar los resultados.</p>\n<p> <br />🌟 Papel del docente<br />El docente actúa como guía y facilitador del aprendizaje, organizando los recursos, orientando el trabajo de los grupos y proporcionando apoyo cuando sea necesario.</p>\n<p>Su función principal es crear situaciones de aprendizaje que permitan al alumnado desarrollar competencias, resolver problemas y construir conocimientos de forma activa.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780082228663-9hqns4160</odePageId>
+  <odeParentPageId>page-mpr9fhoj-cy9c5jcup</odeParentPageId>
+  <pageName>Atención a la diversidad y DUA</pageName>
+  <odeNavStructureOrder>21</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atención a la diversidad y DUA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780082228663-9hqns4160</odePageId>
+      <odeBlockId>block-1780082389299-xpvjlvh2b</odeBlockId>
+      <blockName>Atención a la diversidad y Diseño Universal para el Aprendizaje (DUA)</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780082228663-9hqns4160</odePageId>
+          <odeBlockId>block-1780082389299-xpvjlvh2b</odeBlockId>
+          <odeIdeviceId>idevice-1780082389295-ju9b0fghq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>Atención a la diversidad y Diseño Universal para el Aprendizaje (DUA)</h1>
+<p></p>
+<p>Este proyecto ha sido diseñado teniendo en cuenta los principios del Diseño Universal para el Aprendizaje (DUA), con el objetivo de garantizar la participación y el aprendizaje de todo el alumnado, respetando sus diferentes capacidades, intereses, ritmos y estilos de aprendizaje.</p>
+<p>Las actividades propuestas ofrecen diferentes formas de acceso a la información, distintas posibilidades de participación y diversas maneras de demostrar lo aprendido.</p>
+<p> <br />👀 Múltiples formas de representación<br />La información se presenta mediante diferentes formatos para facilitar la comprensión de las actividades:</p>
+<p>Explicaciones orales.<br />Demostraciones prácticas.<br />Imágenes y pictogramas.<br />Vídeos explicativos.<br />Códigos QR.<br />Recursos digitales interactivos.<br />De esta forma se facilita el acceso a la información a todo el alumnado.</p>
+<p> <br />✍️ Múltiples formas de acción y expresión<br />El alumnado dispone de diferentes formas para participar y demostrar sus aprendizajes:</p>
+<p>Realización de retos motrices.<br />Trabajo cooperativo.<br />Exposición oral.<br />Creación de recursos digitales.<br />Diseño de estaciones del circuito.<br />Autoevaluaciones y cuestionarios digitales.<br /> <br />⭐ Múltiples formas de implicación<br />Las actividades buscan aumentar la motivación y la participación mediante:</p>
+<p>Retos progresivos.<br />Trabajo en equipo.<br />Uso de tecnología.<br />Aprendizaje activo.<br />Participación en la toma de decisiones.<br />Producto final creativo.<br /> <br />🤝 Medidas de atención a la diversidad<br />Durante el desarrollo del proyecto se contemplan diferentes medidas de apoyo:</p>
+<p>Adaptación de la dificultad de los retos.<br />Agrupamientos flexibles.<br />Apoyo entre iguales.<br />Refuerzo visual mediante recursos digitales.<br />Diferentes ritmos de ejecución.<br />Acompañamiento individual cuando sea necesario.<br /> <br />🎯 Finalidad<br />Estas medidas permiten crear un entorno inclusivo donde todo el alumnado pueda participar, progresar y desarrollar sus competencias en función de sus características y necesidades.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780082389295-ju9b0fghq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>Atención a la diversidad y Diseño Universal para el Aprendizaje (DUA)</h1>\n<p></p>\n<p>Este proyecto ha sido diseñado teniendo en cuenta los principios del Diseño Universal para el Aprendizaje (DUA), con el objetivo de garantizar la participación y el aprendizaje de todo el alumnado, respetando sus diferentes capacidades, intereses, ritmos y estilos de aprendizaje.</p>\n<p>Las actividades propuestas ofrecen diferentes formas de acceso a la información, distintas posibilidades de participación y diversas maneras de demostrar lo aprendido.</p>\n<p> <br />👀 Múltiples formas de representación<br />La información se presenta mediante diferentes formatos para facilitar la comprensión de las actividades:</p>\n<p>Explicaciones orales.<br />Demostraciones prácticas.<br />Imágenes y pictogramas.<br />Vídeos explicativos.<br />Códigos QR.<br />Recursos digitales interactivos.<br />De esta forma se facilita el acceso a la información a todo el alumnado.</p>\n<p> <br />✍️ Múltiples formas de acción y expresión<br />El alumnado dispone de diferentes formas para participar y demostrar sus aprendizajes:</p>\n<p>Realización de retos motrices.<br />Trabajo cooperativo.<br />Exposición oral.<br />Creación de recursos digitales.<br />Diseño de estaciones del circuito.<br />Autoevaluaciones y cuestionarios digitales.<br /> <br />⭐ Múltiples formas de implicación<br />Las actividades buscan aumentar la motivación y la participación mediante:</p>\n<p>Retos progresivos.<br />Trabajo en equipo.<br />Uso de tecnología.<br />Aprendizaje activo.<br />Participación en la toma de decisiones.<br />Producto final creativo.<br /> <br />🤝 Medidas de atención a la diversidad<br />Durante el desarrollo del proyecto se contemplan diferentes medidas de apoyo:</p>\n<p>Adaptación de la dificultad de los retos.<br />Agrupamientos flexibles.<br />Apoyo entre iguales.<br />Refuerzo visual mediante recursos digitales.<br />Diferentes ritmos de ejecución.<br />Acompañamiento individual cuando sea necesario.<br /> <br />🎯 Finalidad<br />Estas medidas permiten crear un entorno inclusivo donde todo el alumnado pueda participar, progresar y desarrollar sus competencias en función de sus características y necesidades.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780082249371-v8u01fmal</odePageId>
+  <odeParentPageId>page-mpr9fhoj-cy9c5jcup</odeParentPageId>
+  <pageName>Relación de tareas y criterios de evaluación</pageName>
+  <odeNavStructureOrder>22</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Relación de tareas y criterios de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780082249371-v8u01fmal</odePageId>
+      <odeBlockId>block-1780082453644-gunrz7e0w</odeBlockId>
+      <blockName>Relación de tareas y criterios de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780082249371-v8u01fmal</odePageId>
+          <odeBlockId>block-1780082453644-gunrz7e0w</odeBlockId>
+          <odeIdeviceId>idevice-1780082453639-usjt99120</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">Relación de tareas y criterios de evaluación</h1>
+<p></p>
+<p>La siguiente relación muestra la vinculación existente entre las diferentes tareas desarrolladas durante el proyecto y los criterios de evaluación asociados.</p>
+<p>Esta planificación permite garantizar la coherencia entre las actividades propuestas, los aprendizajes esperados y los instrumentos de evaluación utilizados durante el desarrollo de la situación de aprendizaje.</p>
+<p> <br />📋 Relación de tareas y criterios<br />🏁 Presentación del proyecto y normas digitales<br />Tarea<br />Presentación inicial del circuito y familiarización con las herramientas digitales.</p>
+<p>Criterios de evaluación</p>
+<p>Comprender y seguir consignas motrices utilizando recursos digitales de manera segura y responsable.<br />Utilizar herramientas digitales de forma adecuada dentro del entorno educativo.<br /> <br />📱 Uso de códigos QR y recursos digitales<br />Tarea<br />Acceso a instrucciones y contenidos mediante códigos QR.</p>
+<p>Criterios de evaluación</p>
+<p>Utilizar herramientas digitales de forma autónoma y responsable.<br />Interpretar información audiovisual para mejorar la ejecución motriz.<br /> <br />🤝 Organización cooperativa y reparto de roles<br />Tarea<br />Creación de grupos cooperativos y asignación de funciones.</p>
+<p>Criterios de evaluación</p>
+<p>Participar en actividades cooperativas mostrando actitudes de respeto, inclusión y responsabilidad.<br /> <br />🏃 Estación 1 — Coordinación<br />Tarea<br />Realización de actividades de coordinación motriz mediante apoyos digitales.</p>
+<p>Criterios de evaluación</p>
+<p>Aplicar habilidades motrices básicas y específicas adaptándose a diferentes situaciones motrices con apoyo digital.<br /> <br />⚖️ Estación 2 — Equilibrio<br />Tarea<br />Realización de actividades de equilibrio y control corporal.</p>
+<p>Criterios de evaluación</p>
+<p>Mejorar el equilibrio, el control postural y la coordinación corporal utilizando apoyos tecnológicos.<br /> <br />🤝 Estación 3 — Cooperación<br />Tarea<br />Resolución de retos cooperativos mediante trabajo en equipo.</p>
+<p>Criterios de evaluación</p>
+<p>Resolver retos motores cooperativos mostrando esfuerzo, respeto y capacidad de organización grupal.<br /> <br />🏃‍♂️ Estación 4 — Resistencia<br />Tarea<br />Circuito de resistencia física con control autónomo del esfuerzo.</p>
+<p>Criterios de evaluación</p>
+<p>Regular el esfuerzo físico y desarrollar hábitos de actividad física saludable mediante recursos digitales.<br /> <br />💻 Registro digital y autoevaluación<br />Tarea<br />Registro de resultados y reflexión sobre el propio aprendizaje.</p>
+<p>Criterios de evaluación</p>
+<p>Registrar información relacionada con la práctica física utilizando herramientas digitales.<br />Reflexionar sobre el propio aprendizaje identificando logros y aspectos de mejora.<br /> <br />🎤 Producto final del alumnado<br />Tarea<br />Diseño y presentación de una nueva estación motriz con integración tecnológica.</p>
+<p>Criterios de evaluación</p>
+<p>Comunicar ideas y propuestas relacionadas con la actividad física utilizando recursos digitales.<br />Participar en la mejora de actividades motrices mediante la creatividad y la competencia digital.<br /> <br />🎯 Finalidad<br />Esta relación permite asegurar la coherencia entre la planificación didáctica, las actividades desarrolladas, los criterios de evaluación y los instrumentos utilizados para valorar el aprendizaje del alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780082453639-usjt99120","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">Relación de tareas y criterios de evaluación</h1>\n<p></p>\n<p>La siguiente relación muestra la vinculación existente entre las diferentes tareas desarrolladas durante el proyecto y los criterios de evaluación asociados.</p>\n<p>Esta planificación permite garantizar la coherencia entre las actividades propuestas, los aprendizajes esperados y los instrumentos de evaluación utilizados durante el desarrollo de la situación de aprendizaje.</p>\n<p> <br />📋 Relación de tareas y criterios<br />🏁 Presentación del proyecto y normas digitales<br />Tarea<br />Presentación inicial del circuito y familiarización con las herramientas digitales.</p>\n<p>Criterios de evaluación</p>\n<p>Comprender y seguir consignas motrices utilizando recursos digitales de manera segura y responsable.<br />Utilizar herramientas digitales de forma adecuada dentro del entorno educativo.<br /> <br />📱 Uso de códigos QR y recursos digitales<br />Tarea<br />Acceso a instrucciones y contenidos mediante códigos QR.</p>\n<p>Criterios de evaluación</p>\n<p>Utilizar herramientas digitales de forma autónoma y responsable.<br />Interpretar información audiovisual para mejorar la ejecución motriz.<br /> <br />🤝 Organización cooperativa y reparto de roles<br />Tarea<br />Creación de grupos cooperativos y asignación de funciones.</p>\n<p>Criterios de evaluación</p>\n<p>Participar en actividades cooperativas mostrando actitudes de respeto, inclusión y responsabilidad.<br /> <br />🏃 Estación 1 — Coordinación<br />Tarea<br />Realización de actividades de coordinación motriz mediante apoyos digitales.</p>\n<p>Criterios de evaluación</p>\n<p>Aplicar habilidades motrices básicas y específicas adaptándose a diferentes situaciones motrices con apoyo digital.<br /> <br />⚖️ Estación 2 — Equilibrio<br />Tarea<br />Realización de actividades de equilibrio y control corporal.</p>\n<p>Criterios de evaluación</p>\n<p>Mejorar el equilibrio, el control postural y la coordinación corporal utilizando apoyos tecnológicos.<br /> <br />🤝 Estación 3 — Cooperación<br />Tarea<br />Resolución de retos cooperativos mediante trabajo en equipo.</p>\n<p>Criterios de evaluación</p>\n<p>Resolver retos motores cooperativos mostrando esfuerzo, respeto y capacidad de organización grupal.<br /> <br />🏃‍♂️ Estación 4 — Resistencia<br />Tarea<br />Circuito de resistencia física con control autónomo del esfuerzo.</p>\n<p>Criterios de evaluación</p>\n<p>Regular el esfuerzo físico y desarrollar hábitos de actividad física saludable mediante recursos digitales.<br /> <br />💻 Registro digital y autoevaluación<br />Tarea<br />Registro de resultados y reflexión sobre el propio aprendizaje.</p>\n<p>Criterios de evaluación</p>\n<p>Registrar información relacionada con la práctica física utilizando herramientas digitales.<br />Reflexionar sobre el propio aprendizaje identificando logros y aspectos de mejora.<br /> <br />🎤 Producto final del alumnado<br />Tarea<br />Diseño y presentación de una nueva estación motriz con integración tecnológica.</p>\n<p>Criterios de evaluación</p>\n<p>Comunicar ideas y propuestas relacionadas con la actividad física utilizando recursos digitales.<br />Participar en la mejora de actividades motrices mediante la creatividad y la competencia digital.<br /> <br />🎯 Finalidad<br />Esta relación permite asegurar la coherencia entre la planificación didáctica, las actividades desarrolladas, los criterios de evaluación y los instrumentos utilizados para valorar el aprendizaje del alumnado.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpr9fhoj-aswikvfox</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos y licencia</pageName>
+  <odeNavStructureOrder>15</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos y licencia</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpr9fhoj-aswikvfox</odePageId>
+      <odeBlockId>block-1780082519443-t2r6d672o</odeBlockId>
+      <blockName>Créditos y licencia</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpr9fhoj-aswikvfox</odePageId>
+          <odeBlockId>block-1780082519443-t2r6d672o</odeBlockId>
+          <odeIdeviceId>idevice-1780082519440-1zvgr5y84</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>👨‍🏫 Autoría<br />D. Enrique López Pugnaire<br />DNI: 74676890F<br />Maestro especialista en Educación Física</p>
+<p> <br />📖 Descripción del recurso<br />Circuito Activo con Integración Tecnológica en Educación Física es un recurso educativo digital diseñado para alumnado de 5.º y 6.º de Educación Primaria.</p>
+<p>El proyecto integra actividad física, trabajo cooperativo y competencia digital mediante estaciones motrices apoyadas por herramientas tecnológicas, favoreciendo el aprendizaje activo, la autonomía y la participación del alumnado.</p>
+<p> <br />🎯 Finalidad educativa<br />Este recurso ha sido elaborado como producto final del curso Competencia Digital Docente Nivel B2.</p>
+<p>Su finalidad es promover experiencias de aprendizaje activas e inclusivas, integrando de forma significativa la tecnología digital en el área de Educación Física.</p>
+<p> <br />🛠️ Herramientas utilizadas<br />eXeLearning<br />Genially<br />Google Forms<br />Canva<br />Códigos QR<br />Padlet<br />Symbaloo<br />Recursos digitales educativos<br /> <br />🖼️ Recursos gráficos<br />Las imágenes, iconos e infografías utilizadas en este proyecto han sido creadas específicamente para fines educativos mediante herramientas digitales y recursos gráficos de libre uso educativo.</p>
+<p>Los enlaces externos incorporados mantienen la autoría y condiciones de uso establecidas por sus respectivos creadores.</p>
+<p> <br />⚖️ Licencia de uso<br />Creative Commons Reconocimiento – No Comercial – Compartir Igual 4.0 Internacional (CC BY-NC-SA 4.0)</p>
+<p>Se permite compartir, adaptar y reutilizar este recurso con fines educativos, siempre que se reconozca la autoría, no se utilice con fines comerciales y las obras derivadas se distribuyan bajo la misma licencia.</p>
+<p> <br />📥 Archivo editable<br />El archivo editable en formato eXeLearning (.elp/.elpx) estará disponible para su descarga junto con la publicación del proyecto.</p>
+<p>Descargar archivo editable eXeLearning</p>
+<p> <br />🌟 Agradecimientos<br />A todo el alumnado y profesorado que contribuye diariamente a la mejora de la competencia digital y al desarrollo de metodologías activas que favorecen un aprendizaje más significativo, inclusivo y motivador.</p>
+<p> <br />📅 Fecha de elaboración<br />Curso académico 2025-2026</p>
+<p>Las imágenes e infografías utilizadas en este proyecto han sido creadas específicamente para fines educativos mediante herramientas digitales de creación gráfica e inteligencia artificial. Los recursos externos enlazados conservan la autoría y licencia establecidas por sus respectivos creadores.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780082519440-1zvgr5y84","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>👨‍🏫 Autoría<br />D. Enrique López Pugnaire<br />DNI: 74676890F<br />Maestro especialista en Educación Física</p>\n<p> <br />📖 Descripción del recurso<br />Circuito Activo con Integración Tecnológica en Educación Física es un recurso educativo digital diseñado para alumnado de 5.º y 6.º de Educación Primaria.</p>\n<p>El proyecto integra actividad física, trabajo cooperativo y competencia digital mediante estaciones motrices apoyadas por herramientas tecnológicas, favoreciendo el aprendizaje activo, la autonomía y la participación del alumnado.</p>\n<p> <br />🎯 Finalidad educativa<br />Este recurso ha sido elaborado como producto final del curso Competencia Digital Docente Nivel B2.</p>\n<p>Su finalidad es promover experiencias de aprendizaje activas e inclusivas, integrando de forma significativa la tecnología digital en el área de Educación Física.</p>\n<p> <br />🛠️ Herramientas utilizadas<br />eXeLearning<br />Genially<br />Google Forms<br />Canva<br />Códigos QR<br />Padlet<br />Symbaloo<br />Recursos digitales educativos<br /> <br />🖼️ Recursos gráficos<br />Las imágenes, iconos e infografías utilizadas en este proyecto han sido creadas específicamente para fines educativos mediante herramientas digitales y recursos gráficos de libre uso educativo.</p>\n<p>Los enlaces externos incorporados mantienen la autoría y condiciones de uso establecidas por sus respectivos creadores.</p>\n<p> <br />⚖️ Licencia de uso<br />Creative Commons Reconocimiento – No Comercial – Compartir Igual 4.0 Internacional (CC BY-NC-SA 4.0)</p>\n<p>Se permite compartir, adaptar y reutilizar este recurso con fines educativos, siempre que se reconozca la autoría, no se utilice con fines comerciales y las obras derivadas se distribuyan bajo la misma licencia.</p>\n<p> <br />📥 Archivo editable<br />El archivo editable en formato eXeLearning (.elp/.elpx) estará disponible para su descarga junto con la publicación del proyecto.</p>\n<p>Descargar archivo editable eXeLearning</p>\n<p> <br />🌟 Agradecimientos<br />A todo el alumnado y profesorado que contribuye diariamente a la mejora de la competencia digital y al desarrollo de metodologías activas que favorecen un aprendizaje más significativo, inclusivo y motivador.</p>\n<p> <br />📅 Fecha de elaboración<br />Curso académico 2025-2026</p>\n<p>Las imágenes e infografías utilizadas en este proyecto han sido creadas específicamente para fines educativos mediante herramientas digitales de creación gráfica e inteligencia artificial. Los recursos externos enlazados conservan la autoría y licencia establecidas por sus respectivos creadores.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780082810096-cbgh1cp7x</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Curación de contenidos</pageName>
+  <odeNavStructureOrder>23</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780082830744-0yzxmqo8m</odePageId>
+  <odeParentPageId>page-1780082810096-cbgh1cp7x</odeParentPageId>
+  <pageName>Recursos para el alumnado</pageName>
+  <odeNavStructureOrder>24</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para el alumnado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780082830744-0yzxmqo8m</odePageId>
+      <odeBlockId>block-1780082862297-1hvagyjf7</odeBlockId>
+      <blockName>Recursos para el alumnado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780082830744-0yzxmqo8m</odePageId>
+          <odeBlockId>block-1780082862297-1hvagyjf7</odeBlockId>
+          <odeIdeviceId>idevice-1780082862292-buf9ydqay</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">Recursos para el alumnado</h1>
+<p><br /></p>
+<p>Con el objetivo de facilitar el desarrollo del proyecto, se ha elaborado una recopilación de recursos digitales organizados y seleccionados específicamente para el alumnado.</p>
+<p>Estos materiales permiten acceder a tutoriales, herramientas digitales, bancos de imágenes, recursos sobre seguridad digital y aplicaciones necesarias para elaborar el producto final del proyecto.</p>
+<p>📚 Recursos incluidos<br />Tutoriales de Canva.<br />Vídeos sobre búsqueda segura de información.<br />Recursos sobre derechos de autor y licencias Creative Commons.<br />Google Drive y Documentos compartidos.<br />Bancos de imágenes libres de derechos.<br />Tutoriales básicos de eXeLearning.<br />Aplicaciones para crear vídeos y presentaciones.<br />Recursos de evaluación y autoevaluación digital.<br />🔗 Repositorio del alumnado<br />Padlet</p>
+<p><a href="https://padlet.com/kyke190480/recursos-digitales-para-el-desarrollo-del-proyecto-de-aula-fbxtk9pi2klfif36">https://padlet.com/kyke190480/recursos-digitales-para-el-desarrollo-del-proyecto-de-aula-fbxtk9pi2klfif36</a></p>
+<p></p>
+<p><img src="{{context_path}}/content/resources/Recursos digitales para el alumnado.png" title="Recursos digitales para el alumnado" width="1536" height="1024" alt="Infografía visual que reúne herramientas, tutoriales y recursos digitales seleccionados para ayudar al alumnado durante el desarrollo del proyecto. Incluye recursos sobre creación de contenidos, búsqueda segura de información, derechos de autor, herramientas colaborativas, bancos de imágenes, eXeLearning, recursos audiovisuales y evaluación digital, favoreciendo el aprendizaje autónomo y el desarrollo de la competencia digital." /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780082862292-buf9ydqay","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">Recursos para el alumnado</h1>\n<p><br /></p>\n<p>Con el objetivo de facilitar el desarrollo del proyecto, se ha elaborado una recopilación de recursos digitales organizados y seleccionados específicamente para el alumnado.</p>\n<p>Estos materiales permiten acceder a tutoriales, herramientas digitales, bancos de imágenes, recursos sobre seguridad digital y aplicaciones necesarias para elaborar el producto final del proyecto.</p>\n<p>📚 Recursos incluidos<br />Tutoriales de Canva.<br />Vídeos sobre búsqueda segura de información.<br />Recursos sobre derechos de autor y licencias Creative Commons.<br />Google Drive y Documentos compartidos.<br />Bancos de imágenes libres de derechos.<br />Tutoriales básicos de eXeLearning.<br />Aplicaciones para crear vídeos y presentaciones.<br />Recursos de evaluación y autoevaluación digital.<br />🔗 Repositorio del alumnado<br />Padlet</p>\n<p><a href=\"https://padlet.com/kyke190480/recursos-digitales-para-el-desarrollo-del-proyecto-de-aula-fbxtk9pi2klfif36\">https://padlet.com/kyke190480/recursos-digitales-para-el-desarrollo-del-proyecto-de-aula-fbxtk9pi2klfif36</a></p>\n<p></p>\n<p><img src=\"{{context_path}}/content/resources/Recursos digitales para el alumnado.png\" title=\"Recursos digitales para el alumnado\" width=\"1536\" height=\"1024\" alt=\"Infografía visual que reúne herramientas, tutoriales y recursos digitales seleccionados para ayudar al alumnado durante el desarrollo del proyecto. Incluye recursos sobre creación de contenidos, búsqueda segura de información, derechos de autor, herramientas colaborativas, bancos de imágenes, eXeLearning, recursos audiovisuales y evaluación digital, favoreciendo el aprendizaje autónomo y el desarrollo de la competencia digital.\" /></p>\n<p><br /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780082842645-o97h6izye</odePageId>
+  <odeParentPageId>page-1780082810096-cbgh1cp7x</odeParentPageId>
+  <pageName>Recursos para el profesorado</pageName>
+  <odeNavStructureOrder>25</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para el profesorado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780082842645-o97h6izye</odePageId>
+      <odeBlockId>block-1780082918416-p2ccav2ai</odeBlockId>
+      <blockName>Recursos para el profesorado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780082842645-o97h6izye</odePageId>
+          <odeBlockId>block-1780082918416-p2ccav2ai</odeBlockId>
+          <odeIdeviceId>idevice-1780082918410-py47gd644</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">Recursos para el profesorado</h1>
+<p><br /></p>
+<p>Esta recopilación reúne herramientas digitales utilizadas habitualmente en la práctica docente para facilitar la planificación, organización, creación de contenidos y evaluación del aprendizaje.</p>
+<p>Los recursos han sido organizados mediante una herramienta de curación de contenidos que permite acceder rápidamente a diferentes plataformas educativas.</p>
+<p>🛠️ Herramientas incluidas<br />Google Classroom.<br />Canva.<br />Genially.<br />Kahoot.<br />Quizizz.<br />Liveworksheets.<br />YouTube Edu.<br />TED-Ed.<br />Pixabay.<br />Freepik.<br />Google Drive.<br />OneDrive.<br />ChatGPT.<br />eXeLearning.<br />🔗 Repositorio del profesorado<br />Symbaloo</p>
+<p><a href="https://www.symbaloo.com/shared/AAAAASOecvIAA41-5EeYcQ==">https://www.symbaloo.com/shared/AAAAASOecvIAA41-5EeYcQ==</a></p>
+<p></p>
+<p><img src="{{context_path}}/content/resources/Recursos digitales para el profesorado.png" title="Recursos digitales para el profesorado" width="1536" height="1024" alt="Infografía visual que recopila herramientas digitales utilizadas en la práctica docente para planificar, crear contenidos, organizar recursos y evaluar el aprendizaje. Incluye plataformas educativas, herramientas de diseño, aplicaciones para gamificación, recursos audiovisuales, almacenamiento en la nube, creación de contenidos digitales y herramientas de inteligencia artificial, facilitando la innovación educativa y el desarrollo de la competencia digital docente." /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780082918410-py47gd644","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">Recursos para el profesorado</h1>\n<p><br /></p>\n<p>Esta recopilación reúne herramientas digitales utilizadas habitualmente en la práctica docente para facilitar la planificación, organización, creación de contenidos y evaluación del aprendizaje.</p>\n<p>Los recursos han sido organizados mediante una herramienta de curación de contenidos que permite acceder rápidamente a diferentes plataformas educativas.</p>\n<p>🛠️ Herramientas incluidas<br />Google Classroom.<br />Canva.<br />Genially.<br />Kahoot.<br />Quizizz.<br />Liveworksheets.<br />YouTube Edu.<br />TED-Ed.<br />Pixabay.<br />Freepik.<br />Google Drive.<br />OneDrive.<br />ChatGPT.<br />eXeLearning.<br />🔗 Repositorio del profesorado<br />Symbaloo</p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAASOecvIAA41-5EeYcQ==\">https://www.symbaloo.com/shared/AAAAASOecvIAA41-5EeYcQ==</a></p>\n<p></p>\n<p><img src=\"{{context_path}}/content/resources/Recursos digitales para el profesorado.png\" title=\"Recursos digitales para el profesorado\" width=\"1536\" height=\"1024\" alt=\"Infografía visual que recopila herramientas digitales utilizadas en la práctica docente para planificar, crear contenidos, organizar recursos y evaluar el aprendizaje. Incluye plataformas educativas, herramientas de diseño, aplicaciones para gamificación, recursos audiovisuales, almacenamiento en la nube, creación de contenidos digitales y herramientas de inteligencia artificial, facilitando la innovación educativa y el desarrollo de la competencia digital docente.\" /></p>\n<p><br /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
